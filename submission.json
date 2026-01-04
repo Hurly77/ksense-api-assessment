@@ -1,0 +1,1075 @@
+{
+  "payload": {
+    "high_risk_patients": [
+      "DEMO002",
+      "DEMO012",
+      "DEMO019",
+      "DEMO020",
+      "DEMO022",
+      "DEMO031",
+      "DEMO032",
+      "DEMO033",
+      "DEMO041"
+    ],
+    "fever_patients": [
+      "DEMO008",
+      "DEMO012",
+      "DEMO021",
+      "DEMO037",
+      "DEMO038",
+      "DEMO005"
+    ],
+    "data_quality_issues": [
+      "DEMO004",
+      "DEMO005",
+      "DEMO007",
+      "DEMO023",
+      "DEMO024",
+      "DEMO035",
+      "DEMO036"
+    ]
+  },
+  "patients": {
+    "normalizedPatients": [
+      {
+        "patientId": "DEMO001",
+        "name": "TestPatient, John",
+        "age": 45,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 120,
+          "diastolic": 80
+        },
+        "temperature": 98.6,
+        "visitDate": "2024-01-15T08:00:00.000Z",
+        "diagnosis": "Sample_Hypertension",
+        "medications": "DemoMed_A 10mg, TestDrug_B 500mg"
+      },
+      {
+        "patientId": "DEMO002",
+        "name": "AssessmentUser, Jane",
+        "age": 67,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 140,
+          "diastolic": 90
+        },
+        "temperature": 99.2,
+        "visitDate": "2024-01-16T08:00:00.000Z",
+        "diagnosis": "Eval_Diabetes",
+        "medications": "FakeMed 1000mg"
+      },
+      {
+        "patientId": "DEMO003",
+        "name": "SkillsTest, Bob",
+        "age": 34,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 110,
+          "diastolic": 70
+        },
+        "temperature": 98.4,
+        "visitDate": "2024-01-17T08:00:00.000Z",
+        "diagnosis": "Routine_Checkup",
+        "medications": "n/a"
+      },
+      {
+        "patientId": "DEMO006",
+        "name": "EdgeCase, Diana",
+        "age": 73,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 130,
+          "diastolic": 85
+        },
+        "temperature": 96.2,
+        "visitDate": "2024-01-20T08:00:00.000Z",
+        "diagnosis": "Elderly_Checkup",
+        "medications": "DemoAspirin 81mg daily"
+      },
+      {
+        "patientId": "DEMO008",
+        "name": "BoundaryCase, Grace",
+        "age": 59,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 125,
+          "diastolic": 82
+        },
+        "temperature": 102.3,
+        "visitDate": "2024-01-22T08:00:00.000Z",
+        "diagnosis": "Severe_Fever",
+        "medications": "AssessmentMed 850mg BID"
+      },
+      {
+        "patientId": "DEMO009",
+        "name": "StressTest, Henry",
+        "age": 36,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 135,
+          "diastolic": 88
+        },
+        "temperature": 100.1,
+        "visitDate": "2024-01-23T08:00:00.000Z",
+        "diagnosis": "Mild_Fever",
+        "medications": "DemoMed 50mg"
+      },
+      {
+        "patientId": "DEMO010",
+        "name": "FinalTest, Ivy",
+        "age": 48,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 145,
+          "diastolic": 92
+        },
+        "temperature": 98.1,
+        "visitDate": "2024-01-24T08:00:00.000Z",
+        "diagnosis": "Assessment_Complete",
+        "medications": "n/a"
+      },
+      {
+        "patientId": "DEMO012",
+        "name": "ExtremeCase, Mary",
+        "age": 89,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 180,
+          "diastolic": 110
+        },
+        "temperature": 103.2,
+        "visitDate": "2024-01-25T08:00:00.000Z",
+        "diagnosis": "Critical_Assessment",
+        "medications": "MaxDose 100mg QID"
+      },
+      {
+        "patientId": "DEMO013",
+        "name": "Normal, Sarah",
+        "age": 32,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 118,
+          "diastolic": 78
+        },
+        "temperature": 98.7,
+        "visitDate": "2024-01-26T08:00:00.000Z",
+        "diagnosis": "Annual_Physical",
+        "medications": "Multivitamin daily"
+      },
+      {
+        "patientId": "DEMO014",
+        "name": "Healthy, Mike",
+        "age": 29,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 115,
+          "diastolic": 75
+        },
+        "temperature": 98.3,
+        "visitDate": "2024-01-27T08:00:00.000Z",
+        "diagnosis": "Sports_Physical",
+        "medications": "n/a"
+      },
+      {
+        "patientId": "DEMO015",
+        "name": "Athlete, Lisa",
+        "age": 26,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 108,
+          "diastolic": 68
+        },
+        "temperature": 97.9,
+        "visitDate": "2024-01-28T08:00:00.000Z",
+        "diagnosis": "Pre_Competition",
+        "medications": "Protein supplements"
+      },
+      {
+        "patientId": "DEMO016",
+        "name": "Hypertensive, Robert",
+        "age": 55,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 160,
+          "diastolic": 100
+        },
+        "temperature": 98.5,
+        "visitDate": "2024-01-29T08:00:00.000Z",
+        "diagnosis": "Stage2_Hypertension",
+        "medications": "Lisinopril 20mg, Hydrochlorothiazide 25mg"
+      },
+      {
+        "patientId": "DEMO017",
+        "name": "Borderline, Karen",
+        "age": 49,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 139,
+          "diastolic": 89
+        },
+        "temperature": 98.8,
+        "visitDate": "2024-01-30T08:00:00.000Z",
+        "diagnosis": "Stage1_Hypertension",
+        "medications": "Amlodipine 5mg"
+      },
+      {
+        "patientId": "DEMO018",
+        "name": "Elevated, Tom",
+        "age": 42,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 128,
+          "diastolic": 75
+        },
+        "temperature": 99,
+        "visitDate": "2024-01-31T08:00:00.000Z",
+        "diagnosis": "Elevated_BP",
+        "medications": "Lifestyle modifications"
+      },
+      {
+        "patientId": "DEMO019",
+        "name": "Senior, Betty",
+        "age": 78,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 155,
+          "diastolic": 95
+        },
+        "temperature": 97.8,
+        "visitDate": "2024-02-01T08:00:00.000Z",
+        "diagnosis": "Geriatric_Care",
+        "medications": "Multiple daily meds"
+      },
+      {
+        "patientId": "DEMO020",
+        "name": "Elderly, Walter",
+        "age": 82,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 165,
+          "diastolic": 88
+        },
+        "temperature": 98.1,
+        "visitDate": "2024-02-02T08:00:00.000Z",
+        "diagnosis": "Hypertension_Elderly",
+        "medications": "Losartan 100mg, Metoprolol 50mg"
+      },
+      {
+        "patientId": "DEMO021",
+        "name": "Fever, Amanda",
+        "age": 35,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 125,
+          "diastolic": 80
+        },
+        "temperature": 101.5,
+        "visitDate": "2024-02-03T08:00:00.000Z",
+        "diagnosis": "Viral_Infection",
+        "medications": "Acetaminophen 650mg"
+      },
+      {
+        "patientId": "DEMO022",
+        "name": "LowTemp, David",
+        "age": 68,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 140,
+          "diastolic": 85
+        },
+        "temperature": 96.8,
+        "visitDate": "2024-02-04T08:00:00.000Z",
+        "diagnosis": "Hypothermia_Risk",
+        "medications": "Warming protocol"
+      },
+      {
+        "patientId": "DEMO025",
+        "name": "Young, Emma",
+        "age": 22,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 110,
+          "diastolic": 65
+        },
+        "temperature": 98.4,
+        "visitDate": "2024-02-07T08:00:00.000Z",
+        "diagnosis": "College_Physical",
+        "medications": "Birth control"
+      },
+      {
+        "patientId": "DEMO026",
+        "name": "Student, Alex",
+        "age": 19,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 115,
+          "diastolic": 70
+        },
+        "temperature": 98.9,
+        "visitDate": "2024-02-08T08:00:00.000Z",
+        "diagnosis": "School_Required",
+        "medications": "Allergy medication"
+      },
+      {
+        "patientId": "DEMO027",
+        "name": "Diabetic, Helen",
+        "age": 61,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 148,
+          "diastolic": 92
+        },
+        "temperature": 99.3,
+        "visitDate": "2024-02-09T08:00:00.000Z",
+        "diagnosis": "Type2_Diabetes",
+        "medications": "Metformin 1000mg BID, Insulin"
+      },
+      {
+        "patientId": "DEMO028",
+        "name": "Prediabetic, James",
+        "age": 58,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 142,
+          "diastolic": 88
+        },
+        "temperature": 98.2,
+        "visitDate": "2024-02-10T08:00:00.000Z",
+        "diagnosis": "Prediabetes",
+        "medications": "Lifestyle changes"
+      },
+      {
+        "patientId": "DEMO029",
+        "name": "Pregnant, Maria",
+        "age": 31,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 130,
+          "diastolic": 82
+        },
+        "temperature": 99.1,
+        "visitDate": "2024-02-11T08:00:00.000Z",
+        "diagnosis": "Prenatal_Care",
+        "medications": "Prenatal vitamins"
+      },
+      {
+        "patientId": "DEMO030",
+        "name": "Expecting, Jennifer",
+        "age": 28,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 125,
+          "diastolic": 78
+        },
+        "temperature": 98.8,
+        "visitDate": "2024-02-12T08:00:00.000Z",
+        "diagnosis": "Pregnancy_Checkup",
+        "medications": "Folic acid"
+      },
+      {
+        "patientId": "DEMO031",
+        "name": "Severe, Richard",
+        "age": 66,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 190,
+          "diastolic": 120
+        },
+        "temperature": 98.7,
+        "visitDate": "2024-02-13T08:00:00.000Z",
+        "diagnosis": "Hypertensive_Crisis",
+        "medications": "Emergency protocol"
+      },
+      {
+        "patientId": "DEMO032",
+        "name": "Critical, Nancy",
+        "age": 72,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 200,
+          "diastolic": 110
+        },
+        "temperature": 99.4,
+        "visitDate": "2024-02-14T08:00:00.000Z",
+        "diagnosis": "Malignant_Hypertension",
+        "medications": "ICU admission"
+      },
+      {
+        "patientId": "DEMO033",
+        "name": "Cardiac, Paul",
+        "age": 69,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 152,
+          "diastolic": 95
+        },
+        "temperature": 98.3,
+        "visitDate": "2024-02-15T08:00:00.000Z",
+        "diagnosis": "Heart_Disease",
+        "medications": "Carvedilol 25mg, Aspirin 81mg"
+      },
+      {
+        "patientId": "DEMO034",
+        "name": "Arrhythmia, Linda",
+        "age": 64,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 138,
+          "diastolic": 86
+        },
+        "temperature": 98.9,
+        "visitDate": "2024-02-16T08:00:00.000Z",
+        "diagnosis": "Atrial_Fibrillation",
+        "medications": "Warfarin 5mg, Digoxin 0.25mg"
+      },
+      {
+        "patientId": "DEMO037",
+        "name": "HighFever, Chris",
+        "age": 39,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 120,
+          "diastolic": 78
+        },
+        "temperature": 104.1,
+        "visitDate": "2024-02-19T08:00:00.000Z",
+        "diagnosis": "Severe_Fever",
+        "medications": "Antipyretics, IV fluids"
+      },
+      {
+        "patientId": "DEMO038",
+        "name": "Septic, Rachel",
+        "age": 57,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 88,
+          "diastolic": 55
+        },
+        "temperature": 102.8,
+        "visitDate": "2024-02-20T08:00:00.000Z",
+        "diagnosis": "Sepsis",
+        "medications": "Antibiotics, Pressors"
+      },
+      {
+        "patientId": "DEMO039",
+        "name": "MiddleAge, Kevin",
+        "age": 45,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 132,
+          "diastolic": 84
+        },
+        "temperature": 98.5,
+        "visitDate": "2024-02-21T08:00:00.000Z",
+        "diagnosis": "Routine_Screening",
+        "medications": "Statin therapy"
+      },
+      {
+        "patientId": "DEMO040",
+        "name": "Mature, Barbara",
+        "age": 52,
+        "gender": "F",
+        "bloodPressure": {
+          "systolic": 144,
+          "diastolic": 89
+        },
+        "temperature": 98.7,
+        "visitDate": "2024-02-22T08:00:00.000Z",
+        "diagnosis": "Menopause_Care",
+        "medications": "HRT therapy"
+      },
+      {
+        "patientId": "DEMO041",
+        "name": "VeryOld, Ernest",
+        "age": 95,
+        "gender": "M",
+        "bloodPressure": {
+          "systolic": 175,
+          "diastolic": 85
+        },
+        "temperature": 97.2,
+        "visitDate": "2024-02-23T08:00:00.000Z",
+        "diagnosis": "Centenarian_Care",
+        "medications": "Comfort measures"
+      }
+    ],
+    "malformedPatients": [
+      {
+        "patient": {
+          "patientId": "DEMO004",
+          "name": "CodeChallenge, Alice",
+          "age": 52,
+          "gender": "F",
+          "bloodPressure": {
+            "systolic": -1,
+            "diastolic": -1
+          },
+          "temperature": 99.1,
+          "visitDate": "2024-01-18T08:00:00.000Z",
+          "diagnosis": "Test_Hypertension",
+          "medications": "AssessmentDrug 20mg"
+        },
+        "malformedFields": [
+          "blood_pressure"
+        ]
+      },
+      {
+        "patient": {
+          "patientId": "DEMO005",
+          "name": "DataTest, Charlie",
+          "age": 28,
+          "gender": "M",
+          "bloodPressure": {
+            "systolic": -1,
+            "diastolic": -1
+          },
+          "temperature": 101.8,
+          "visitDate": "2024-01-19T08:00:00.000Z",
+          "diagnosis": "Fever_Assessment",
+          "medications": "TestFlu 75mg"
+        },
+        "malformedFields": [
+          "blood_pressure"
+        ]
+      },
+      {
+        "patient": {
+          "patientId": "DEMO007",
+          "name": "ErrorTest, Frank",
+          "age": 41,
+          "gender": "M",
+          "bloodPressure": {
+            "systolic": 150,
+            "diastolic": 95
+          },
+          "temperature": -1,
+          "visitDate": "2024-01-21T08:00:00.000Z",
+          "diagnosis": "High_Fever",
+          "medications": "TestAntibiotic 500mg TID"
+        },
+        "malformedFields": [
+          "temperature"
+        ]
+      },
+      {
+        "patient": {
+          "patientId": "DEMO023",
+          "name": "Problematic, Carol",
+          "age": 54,
+          "gender": "F",
+          "bloodPressure": {
+            "systolic": -1,
+            "diastolic": -1
+          },
+          "temperature": 99.7,
+          "visitDate": "2024-02-05T08:00:00.000Z",
+          "diagnosis": "Incomplete_Data",
+          "medications": "Unknown dosage"
+        },
+        "malformedFields": [
+          "blood_pressure"
+        ]
+      },
+      {
+        "patient": {
+          "patientId": "DEMO024",
+          "name": "Inconsistent, Mark",
+          "age": 43,
+          "gender": "M",
+          "bloodPressure": {
+            "systolic": -1,
+            "diastolic": -1
+          },
+          "temperature": 98.6,
+          "visitDate": "2024-02-06T08:00:00.000Z",
+          "diagnosis": "Data_Entry_Error",
+          "medications": "Correcting records"
+        },
+        "malformedFields": [
+          "blood_pressure"
+        ]
+      },
+      {
+        "patient": {
+          "patientId": "DEMO035",
+          "name": "Nullish, George",
+          "age": -1,
+          "gender": "M",
+          "bloodPressure": {
+            "systolic": 145,
+            "diastolic": 90
+          },
+          "temperature": 98.6,
+          "visitDate": "2024-02-17T08:00:00.000Z",
+          "diagnosis": "Missing_Age",
+          "medications": "Age verification needed"
+        },
+        "malformedFields": [
+          "age"
+        ]
+      },
+      {
+        "patient": {
+          "patientId": "DEMO036",
+          "name": "Undefined, Susan",
+          "age": 47,
+          "gender": "F",
+          "bloodPressure": {
+            "systolic": -1,
+            "diastolic": -1
+          },
+          "temperature": 99.2,
+          "visitDate": "2024-02-18T08:00:00.000Z",
+          "diagnosis": "Equipment_Malfunction",
+          "medications": "Recheck vitals"
+        },
+        "malformedFields": [
+          "blood_pressure"
+        ]
+      }
+    ],
+    "raw": [
+      {
+        "patient_id": "DEMO001",
+        "name": "TestPatient, John",
+        "age": 45,
+        "gender": "M",
+        "blood_pressure": "120/80",
+        "temperature": 98.6,
+        "visit_date": "2024-01-15",
+        "diagnosis": "Sample_Hypertension",
+        "medications": "DemoMed_A 10mg, TestDrug_B 500mg"
+      },
+      {
+        "patient_id": "DEMO002",
+        "name": "AssessmentUser, Jane",
+        "age": 67,
+        "gender": "F",
+        "blood_pressure": "140/90",
+        "temperature": 99.2,
+        "visit_date": "2024-01-16",
+        "diagnosis": "Eval_Diabetes",
+        "medications": "FakeMed 1000mg"
+      },
+      {
+        "patient_id": "DEMO003",
+        "name": "SkillsTest, Bob",
+        "age": 34,
+        "gender": "M",
+        "blood_pressure": "110/70",
+        "temperature": 98.4,
+        "visit_date": "2024-01-17",
+        "diagnosis": "Routine_Checkup",
+        "medications": "n/a"
+      },
+      {
+        "patient_id": "DEMO004",
+        "name": "CodeChallenge, Alice",
+        "age": 52,
+        "gender": "F",
+        "blood_pressure": "INVALID_BP_FORMAT",
+        "temperature": 99.1,
+        "visit_date": "2024-01-18",
+        "diagnosis": "Test_Hypertension",
+        "medications": "AssessmentDrug 20mg"
+      },
+      {
+        "patient_id": "DEMO005",
+        "name": "DataTest, Charlie",
+        "age": 28,
+        "gender": "M",
+        "blood_pressure": "N/A",
+        "temperature": 101.8,
+        "visit_date": "2024-01-19",
+        "diagnosis": "Fever_Assessment",
+        "medications": "TestFlu 75mg"
+      },
+      {
+        "patient_id": "DEMO006",
+        "name": "EdgeCase, Diana",
+        "age": 73,
+        "gender": "F",
+        "blood_pressure": "130/85",
+        "temperature": 96.2,
+        "visit_date": "2024-01-20",
+        "diagnosis": "Elderly_Checkup",
+        "medications": "DemoAspirin 81mg daily"
+      },
+      {
+        "patient_id": "DEMO007",
+        "name": "ErrorTest, Frank",
+        "age": 41,
+        "gender": "M",
+        "blood_pressure": "150/95",
+        "temperature": "TEMP_ERROR",
+        "visit_date": "2024-01-21",
+        "diagnosis": "High_Fever",
+        "medications": "TestAntibiotic 500mg TID"
+      },
+      {
+        "patient_id": "DEMO008",
+        "name": "BoundaryCase, Grace",
+        "age": 59,
+        "gender": "F",
+        "blood_pressure": "125/82",
+        "temperature": 102.3,
+        "visit_date": "2024-01-22",
+        "diagnosis": "Severe_Fever",
+        "medications": "AssessmentMed 850mg BID"
+      },
+      {
+        "patient_id": "DEMO009",
+        "name": "StressTest, Henry",
+        "age": 36,
+        "gender": "M",
+        "blood_pressure": "135/88",
+        "temperature": 100.1,
+        "visit_date": "2024-01-23",
+        "diagnosis": "Mild_Fever",
+        "medications": "DemoMed 50mg"
+      },
+      {
+        "patient_id": "DEMO010",
+        "name": "FinalTest, Ivy",
+        "age": 48,
+        "gender": "F",
+        "blood_pressure": "145/92",
+        "temperature": 98.1,
+        "visit_date": "2024-01-24",
+        "diagnosis": "Assessment_Complete",
+        "medications": "n/a"
+      },
+      {
+        "patient_id": "DEMO012",
+        "name": "ExtremeCase, Mary",
+        "age": 89,
+        "gender": "F",
+        "blood_pressure": "180/110",
+        "temperature": 103.2,
+        "visit_date": "2024-01-25",
+        "diagnosis": "Critical_Assessment",
+        "medications": "MaxDose 100mg QID"
+      },
+      {
+        "patient_id": "DEMO013",
+        "name": "Normal, Sarah",
+        "age": 32,
+        "gender": "F",
+        "blood_pressure": "118/78",
+        "temperature": 98.7,
+        "visit_date": "2024-01-26",
+        "diagnosis": "Annual_Physical",
+        "medications": "Multivitamin daily"
+      },
+      {
+        "patient_id": "DEMO014",
+        "name": "Healthy, Mike",
+        "age": 29,
+        "gender": "M",
+        "blood_pressure": "115/75",
+        "temperature": 98.3,
+        "visit_date": "2024-01-27",
+        "diagnosis": "Sports_Physical",
+        "medications": "n/a"
+      },
+      {
+        "patient_id": "DEMO015",
+        "name": "Athlete, Lisa",
+        "age": 26,
+        "gender": "F",
+        "blood_pressure": "108/68",
+        "temperature": 97.9,
+        "visit_date": "2024-01-28",
+        "diagnosis": "Pre_Competition",
+        "medications": "Protein supplements"
+      },
+      {
+        "patient_id": "DEMO016",
+        "name": "Hypertensive, Robert",
+        "age": 55,
+        "gender": "M",
+        "blood_pressure": "160/100",
+        "temperature": 98.5,
+        "visit_date": "2024-01-29",
+        "diagnosis": "Stage2_Hypertension",
+        "medications": "Lisinopril 20mg, Hydrochlorothiazide 25mg"
+      },
+      {
+        "patient_id": "DEMO017",
+        "name": "Borderline, Karen",
+        "age": 49,
+        "gender": "F",
+        "blood_pressure": "139/89",
+        "temperature": 98.8,
+        "visit_date": "2024-01-30",
+        "diagnosis": "Stage1_Hypertension",
+        "medications": "Amlodipine 5mg"
+      },
+      {
+        "patient_id": "DEMO018",
+        "name": "Elevated, Tom",
+        "age": 42,
+        "gender": "M",
+        "blood_pressure": "128/75",
+        "temperature": 99,
+        "visit_date": "2024-01-31",
+        "diagnosis": "Elevated_BP",
+        "medications": "Lifestyle modifications"
+      },
+      {
+        "patient_id": "DEMO019",
+        "name": "Senior, Betty",
+        "age": 78,
+        "gender": "F",
+        "blood_pressure": "155/95",
+        "temperature": 97.8,
+        "visit_date": "2024-02-01",
+        "diagnosis": "Geriatric_Care",
+        "medications": "Multiple daily meds"
+      },
+      {
+        "patient_id": "DEMO020",
+        "name": "Elderly, Walter",
+        "age": 82,
+        "gender": "M",
+        "blood_pressure": "165/88",
+        "temperature": 98.1,
+        "visit_date": "2024-02-02",
+        "diagnosis": "Hypertension_Elderly",
+        "medications": "Losartan 100mg, Metoprolol 50mg"
+      },
+      {
+        "patient_id": "DEMO021",
+        "name": "Fever, Amanda",
+        "age": 35,
+        "gender": "F",
+        "blood_pressure": "125/80",
+        "temperature": 101.5,
+        "visit_date": "2024-02-03",
+        "diagnosis": "Viral_Infection",
+        "medications": "Acetaminophen 650mg"
+      },
+      {
+        "patient_id": "DEMO022",
+        "name": "LowTemp, David",
+        "age": 68,
+        "gender": "M",
+        "blood_pressure": "140/85",
+        "temperature": 96.8,
+        "visit_date": "2024-02-04",
+        "diagnosis": "Hypothermia_Risk",
+        "medications": "Warming protocol"
+      },
+      {
+        "patient_id": "DEMO023",
+        "name": "Problematic, Carol",
+        "age": 54,
+        "gender": "F",
+        "blood_pressure": "150/",
+        "temperature": 99.7,
+        "visit_date": "2024-02-05",
+        "diagnosis": "Incomplete_Data",
+        "medications": "Unknown dosage"
+      },
+      {
+        "patient_id": "DEMO024",
+        "name": "Inconsistent, Mark",
+        "age": 43,
+        "gender": "M",
+        "blood_pressure": "/95",
+        "temperature": 98.6,
+        "visit_date": "2024-02-06",
+        "diagnosis": "Data_Entry_Error",
+        "medications": "Correcting records"
+      },
+      {
+        "patient_id": "DEMO025",
+        "name": "Young, Emma",
+        "age": 22,
+        "gender": "F",
+        "blood_pressure": "110/65",
+        "temperature": 98.4,
+        "visit_date": "2024-02-07",
+        "diagnosis": "College_Physical",
+        "medications": "Birth control"
+      },
+      {
+        "patient_id": "DEMO026",
+        "name": "Student, Alex",
+        "age": 19,
+        "gender": "M",
+        "blood_pressure": "115/70",
+        "temperature": 98.9,
+        "visit_date": "2024-02-08",
+        "diagnosis": "School_Required",
+        "medications": "Allergy medication"
+      },
+      {
+        "patient_id": "DEMO027",
+        "name": "Diabetic, Helen",
+        "age": 61,
+        "gender": "F",
+        "blood_pressure": "148/92",
+        "temperature": 99.3,
+        "visit_date": "2024-02-09",
+        "diagnosis": "Type2_Diabetes",
+        "medications": "Metformin 1000mg BID, Insulin"
+      },
+      {
+        "patient_id": "DEMO028",
+        "name": "Prediabetic, James",
+        "age": 58,
+        "gender": "M",
+        "blood_pressure": "142/88",
+        "temperature": 98.2,
+        "visit_date": "2024-02-10",
+        "diagnosis": "Prediabetes",
+        "medications": "Lifestyle changes"
+      },
+      {
+        "patient_id": "DEMO029",
+        "name": "Pregnant, Maria",
+        "age": 31,
+        "gender": "F",
+        "blood_pressure": "130/82",
+        "temperature": 99.1,
+        "visit_date": "2024-02-11",
+        "diagnosis": "Prenatal_Care",
+        "medications": "Prenatal vitamins"
+      },
+      {
+        "patient_id": "DEMO030",
+        "name": "Expecting, Jennifer",
+        "age": 28,
+        "gender": "F",
+        "blood_pressure": "125/78",
+        "temperature": 98.8,
+        "visit_date": "2024-02-12",
+        "diagnosis": "Pregnancy_Checkup",
+        "medications": "Folic acid"
+      },
+      {
+        "patient_id": "DEMO031",
+        "name": "Severe, Richard",
+        "age": 66,
+        "gender": "M",
+        "blood_pressure": "190/120",
+        "temperature": 98.7,
+        "visit_date": "2024-02-13",
+        "diagnosis": "Hypertensive_Crisis",
+        "medications": "Emergency protocol"
+      },
+      {
+        "patient_id": "DEMO032",
+        "name": "Critical, Nancy",
+        "age": 72,
+        "gender": "F",
+        "blood_pressure": "200/110",
+        "temperature": 99.4,
+        "visit_date": "2024-02-14",
+        "diagnosis": "Malignant_Hypertension",
+        "medications": "ICU admission"
+      },
+      {
+        "patient_id": "DEMO033",
+        "name": "Cardiac, Paul",
+        "age": 69,
+        "gender": "M",
+        "blood_pressure": "152/95",
+        "temperature": 98.3,
+        "visit_date": "2024-02-15",
+        "diagnosis": "Heart_Disease",
+        "medications": "Carvedilol 25mg, Aspirin 81mg"
+      },
+      {
+        "patient_id": "DEMO034",
+        "name": "Arrhythmia, Linda",
+        "age": 64,
+        "gender": "F",
+        "blood_pressure": "138/86",
+        "temperature": 98.9,
+        "visit_date": "2024-02-16",
+        "diagnosis": "Atrial_Fibrillation",
+        "medications": "Warfarin 5mg, Digoxin 0.25mg"
+      },
+      {
+        "patient_id": "DEMO035",
+        "name": "Nullish, George",
+        "age": null,
+        "gender": "M",
+        "blood_pressure": "145/90",
+        "temperature": 98.6,
+        "visit_date": "2024-02-17",
+        "diagnosis": "Missing_Age",
+        "medications": "Age verification needed"
+      },
+      {
+        "patient_id": "DEMO036",
+        "name": "Undefined, Susan",
+        "age": 47,
+        "gender": "F",
+        "temperature": 99.2,
+        "visit_date": "2024-02-18",
+        "diagnosis": "Equipment_Malfunction",
+        "medications": "Recheck vitals"
+      },
+      {
+        "patient_id": "DEMO037",
+        "name": "HighFever, Chris",
+        "age": 39,
+        "gender": "M",
+        "blood_pressure": "120/78",
+        "temperature": 104.1,
+        "visit_date": "2024-02-19",
+        "diagnosis": "Severe_Fever",
+        "medications": "Antipyretics, IV fluids"
+      },
+      {
+        "patient_id": "DEMO038",
+        "name": "Septic, Rachel",
+        "age": 57,
+        "gender": "F",
+        "blood_pressure": "88/55",
+        "temperature": 102.8,
+        "visit_date": "2024-02-20",
+        "diagnosis": "Sepsis",
+        "medications": "Antibiotics, Pressors"
+      },
+      {
+        "patient_id": "DEMO039",
+        "name": "MiddleAge, Kevin",
+        "age": 45,
+        "gender": "M",
+        "blood_pressure": "132/84",
+        "temperature": 98.5,
+        "visit_date": "2024-02-21",
+        "diagnosis": "Routine_Screening",
+        "medications": "Statin therapy"
+      },
+      {
+        "patient_id": "DEMO040",
+        "name": "Mature, Barbara",
+        "age": 52,
+        "gender": "F",
+        "blood_pressure": "144/89",
+        "temperature": 98.7,
+        "visit_date": "2024-02-22",
+        "diagnosis": "Menopause_Care",
+        "medications": "HRT therapy"
+      },
+      {
+        "patient_id": "DEMO041",
+        "name": "VeryOld, Ernest",
+        "age": 95,
+        "gender": "M",
+        "blood_pressure": "175/85",
+        "temperature": 97.2,
+        "visit_date": "2024-02-23",
+        "diagnosis": "Centenarian_Care",
+        "medications": "Comfort measures"
+      },
+      null
+    ]
+  }
+}

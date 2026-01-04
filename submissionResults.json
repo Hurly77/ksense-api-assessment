@@ -1,0 +1,44 @@
+{
+  "score": 61.041666666666664,
+  "percentage": 61,
+  "status": "FAIL",
+  "breakdown": {
+    "high_risk": {
+      "score": 23,
+      "max": 50,
+      "correct": 20,
+      "submitted": 9,
+      "matches": 9
+    },
+    "fever": {
+      "score": 17,
+      "max": 25,
+      "correct": 9,
+      "submitted": 6,
+      "matches": 6
+    },
+    "data_quality": {
+      "score": 22,
+      "max": 25,
+      "correct": 8,
+      "submitted": 7,
+      "matches": 7
+    }
+  },
+  "feedback": {
+    "strengths": [],
+    "issues": [
+      "🔄 High-risk patients: 9/20 correct, but 11 missed",
+      "🔄 Fever patients: 6/9 correct, but 3 missed",
+      "🔄 Data quality issues: 7/8 correct, but 1 missed"
+    ]
+  },
+  "attempt_number": 3,
+  "max_attempts": 3,
+  "remaining_attempts": 0,
+  "is_personal_best": false,
+  "best_score": 64,
+  "best_attempt_number": 2,
+  "can_resubmit": false,
+  "processed_in_ms": 201
+}
